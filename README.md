@@ -103,10 +103,8 @@ aprendí que separar el código en módulos y revisarlo con flake8 lo hace más
 fácil de leer, de probar y de cambiar: pasar de CSV a SQLite casi no tocó
 el algoritmo ni la pantalla.
 
-**Lo que más me gustó.** [ESCRIBE AQUÍ con tus palabras qué temas o
-dinámicas te gustaron más.]
+**Lo que más me gustó.** La construcción de un sistema completo por capas me gustó mucho, tomando en cuenta que no lo había hecho antes.
 
-**Lo que no me gustó.** [ESCRIBE AQUÍ qué no te gustó de la materia.]
+**Lo que no me gustó.** El manejo de errores me parece un tema que me falta por explorar y dominar.
 
-**Qué se puede mejorar.** [ESCRIBE AQUÍ qué áreas crees que pueden mejorar,
-tuyas o de la materia.]
+**Qué se puede mejorar.** El manejo de las bases de datos con SQL.
