@@ -1,0 +1,8 @@
+# Librerías usadas en el proyecto (versión exacta con la que se probó)
+# sqlite3, pathlib y contextlib vienen incluidas con Python: no se instalan.
+
+# Interfaz web: formularios, pestañas, tablas y selectores de la aplicación
+streamlit==1.67.0
+
+# Tabla (DataFrame) con el resultado de la consulta JOIN a SQLite
+pandas==3.0.6
